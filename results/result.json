@@ -1,0 +1,17 @@
+{
+ "name": "wslb_astra",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above majority vote",
+ "metric": "test accuracy (binary)",
+ "value": 0.7661,
+ "chance": 0.7272,
+ "first10_loss": 0.50621,
+ "last10_loss": 0.02265,
+ "gpu_h": 0.001,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 16:09",
+ "notes": "ASTRA (Karamanolakis et al. 2021): student MLP + rule attention network (per-LF attention from the student's hidden layer, sigmoid); teacher soft label = attention-weighted LF votes + uniform student vote, trained on the 100-crop dev set (CE) and on the unlabelled crops (minimum entropy); the student is self-trained on the teacher's soft labels; 5 rounds; 7333 unlabelled / 1851 test crops; given LFs: coverage 0.47, accuracies 0.44-0.81; logged loss = rule attention network loss; seed 777"
+}
